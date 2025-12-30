@@ -13,3 +13,6 @@
 - 使用 SSH 成功推送到 GitHub
 
 本项目用于学习 Git 与 GitHub 的标准开发流程。
+
+- 演示如何创建 PR
+- 展示 GitHub 项目功能
